@@ -92,7 +92,7 @@ export default function Hero() {
         <div className="animate-fadeUp [animation-delay:250ms] opacity-0">
           <div className="rounded-2xl border border-border bg-surface p-8 shadow-2xl shadow-black/40">
             <img 
-              src="/profile.jpg" 
+              src="/icons/profile.jpeg" 
               alt="James Mbugua" 
               className="w-20 h-20 rounded-full object-cover border-2 border-amber/30 bg-elevated mb-6 shadow-lg shadow-amber/5"
             />

@@ -40,7 +40,7 @@ export default function About() {
             
             <div className="relative rounded-2xl overflow-hidden border border-border bg-surface shadow-2xl">
               <img 
-                src="/profile.jpg" 
+                src="/icons/about.jpeg" 
                 alt="James Mbugua" 
                 className="w-full aspect-[4/5] object-cover hover:scale-105 hover:rotate-1 transition-all duration-700 ease-out grayscale-[20%] hover:grayscale-0"
               />
